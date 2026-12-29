@@ -1,6 +1,6 @@
 _site/
-.sass-cache/
+.jekyll-cache/
 .jekyll-metadata
-.sublime-project
-.sublime-workspace
+.sass-cache/
+vendor/
 .DS_Store
