@@ -18,7 +18,7 @@
 
           <nav class="cover-navigation cover-navigation--primary">
             <ul class="navigation">
-              <li class="navigation__item"><a href="{{ '/files/Resume.pdf' | relative_url }}" title="link to resume" class="blog-button">Resume</a></li>
+              <li class="navigation__item"><a href="{{ '/files/Resume.pdf' | relative_url }}" title="Link to Resume" class="blog-button">Resume</a></li>
             </ul>
           </nav>
 
@@ -66,9 +66,9 @@
             {% endif %}
 
             {% if site.author.email %}
-              <!-- Email (obfuscated with HTML entities to deter scrapers) -->
+              <!-- Email -->
               <li class="navigation__item">
-                <a href="mailto:kwkroeger&#64;gmail&#46;com" title="Email {{ site.author.name }}" target="_blank">
+                <a href="mailto:{{ site.author.email }}" title="Email {{ site.author.email }}" target="_blank">
                   <i class="icon icon-mail"></i>
                   <span class="label">Email</span>
                 </a>
